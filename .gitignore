@@ -1,0 +1,18 @@
+# Scratch conventions
+&*
+-*
+.temp/
+.tmp/
+*.temp
+*.tmp
+sandbox/
+scratch/
+temp/
+tmp/
+
+# OS droppings
+Desktop.ini
+ehthumbs.db
+Thumbs.db
+._*
+.DS_Store
