@@ -86,15 +86,18 @@ Search the discovery list above.
     not a file edit — surface this explicitly and get consent before running
     `code --install-extension streetsidesoftware.code-spell-checker`. Never
     install silently.
-  - Either way, propose creating a minimal root config (the house skeleton):
-    ```yaml
-    dictionaries: []
-    dictionaryDefinitions: []
-    ignorePaths: []
-    ignoreWords: []
-    import: []
-    version: '0.2'
-    words: []
+  - Either way, propose creating a minimal root config, `cspell.config.json`
+    (the house skeleton):
+    ```json
+    {
+      "dictionaries": [],
+      "dictionaryDefinitions": [],
+      "ignorePaths": [],
+      "ignoreWords": [],
+      "import": [],
+      "version": "0.2",
+      "words": []
+    }
     ```
     unless the project already centralizes config in `package.json`'s
     `"cSpell"` key — extend that instead of introducing a second source of
